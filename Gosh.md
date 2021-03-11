@@ -1,20 +1,5 @@
 # Gosh: a pluggable command shell in Go
 
-[![Vladimir Vivien](https://miro.medium.com/fit/c/56/56/1*FhusGAyQctbtxjUhNVMwqA.jpeg)](https://medium.com/@vladimirvivien?source=post_page-----cf25102c8439--------------------------------)
-
-[Vladimir Vivien](https://medium.com/@vladimirvivien?source=post_page-----cf25102c8439--------------------------------)
-
-[
-
-Apr 3, 2017·4 min read
-
-](https://medium.com/@vladimirvivien/gosh-a-pluggable-command-shell-in-go-cf25102c8439?source=post_page-----cf25102c8439--------------------------------)
-
-![Image for post](https://miro.medium.com/max/60/1*59QiSVia36yeCT-eACX3gA.png?q=20)
-
-![Image for post](https://miro.medium.com/max/5184/1*59QiSVia36yeCT-eACX3gA.png)
-
-![Image for post](https://miro.medium.com/max/10368/1*59QiSVia36yeCT-eACX3gA.png)
 
 Since the plugin system was announced, I wanted to created a framework for creating interactive command shell programs where commands are implemented using Go plugins (the idea originated from an old [Java project](https://github.com/vladimirvivien/clamshell-cli) of mine). So I created *Gosh* (Go shell).
 
