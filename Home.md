@@ -1,2 +1,2 @@
-**Welcome to the dbs wiki!**
+**Welcome to the dbs wiki!**   
 Новости и стратегии
